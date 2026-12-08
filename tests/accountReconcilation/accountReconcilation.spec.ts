@@ -1258,7 +1258,7 @@ test('FIN-TC-1222: TC_528_Account Reconciliation_verify that To Due date label a
  });
  
 //39
-test('FIN-TC-1223:TC_529_Account Reconciliation_verify that calender icon is displayed', async ({ page }) => {
+test('FIN-TC-1223: TC_529_Account Reconciliation_verify that calender icon is displayed', async ({ page }) => {
  
     const loginPage: LoginPage = new LoginPage(page);
     const accountReconcilationPage: AccountReconcilationPage = new AccountReconcilationPage(page);

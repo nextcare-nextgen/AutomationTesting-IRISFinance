@@ -1,190 +1,1106 @@
-<testsuites id="" name="" tests="14" failures="3" skipped="0" errors="0" time="840.094956">
-<testsuite name="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" timestamp="2026-11-19T09:09:37.359Z" hostname="Mawista-EU" tests="14" failures="3" skipped="0" time="822.638" errors="0">
-<testcase name="FIN-TC-1741 @smoke: TC_001_Payment Orders_Verify that the user is able to navigate to Payment Orders_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="34.159">
+<testsuites id="" name="" tests="50" failures="11" skipped="0" errors="0" time="3592.903767">
+<testsuite name="tests\accountReconcilation\accountReconcilation.spec.ts" timestamp="2026-12-02T12:14:45.319Z" hostname="Mawista-EU" tests="50" failures="11" skipped="0" time="3499.849" errors="0">
+<testcase name="FIN-TC-131: TC_132_Account Reconciliation_Verify that user is navigate to Account  Reconciliation" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="25.438">
 <system-out>
 <![CDATA[✅ Login process completed
 ]]>
 </system-out>
 </testcase>
-<testcase name="FIN-TC-1742 @smoke: TC_002_Create New_verify that click on create new button Payment Order popup window display_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="91.223">
-<failure message="smokeTestingSuite.spec.ts:28:6 FIN-TC-1742 @smoke: TC_002_Create New_verify that click on create new button Payment Order popup window display_Smoke" type="FAILURE">
-<![CDATA[  [Mawista-EU] › tests\smokeTestingSuite\smokeTestingSuite.spec.ts:28:6 › FIN-TC-1742 @smoke: TC_002_Create New_verify that click on create new button Payment Order popup window display_Smoke › Search all the mandatory feilds 
+<testcase name="FIN-TC-132: TC_133_Account Reconciliation_Verify that  Validbreadcrumbs are displayed Finance &gt;Account  Reconciliation" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="107.123">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:28:5 FIN-TC-132: TC_133_Account Reconciliation_Verify that  Validbreadcrumbs are displayed Finance &gt;Account  Reconciliation" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:28:5 › FIN-TC-132: TC_133_Account Reconciliation_Verify that  Validbreadcrumbs are displayed Finance >Account  Reconciliation › User Enter Username and Password 
 
-    Error: Exact payer option "TEST PAYER (Do Not Use1)" must be selected
+    Error: Timed out 30000ms waiting for expect(locator).toBeEnabled()
 
-    expect(received).toBeTruthy()
-
-    Received: false
-
-       at page-objects\smokeTestingSuite-pages\smokeTestingSuite-pages.ts:197
-
-      195 |             }
-      196 |         }
-    > 197 |         expect(payerSelected, `Exact payer option "${payer}" must be selected`).toBeTruthy();
-          |                                                                                 ^
-      198 |         await this.appLoader.waitFor({ state: "hidden", timeout: 30000 }).catch(() => {});
-      199 |
-      200 |         await expect(this.poAccount).toBeVisible({ timeout: 10000 });
-
-        at SmokeTestingSuitePage.fillMandaoryDetails (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\smokeTestingSuite-pages\smokeTestingSuite-pages.ts:197:81)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\smokeTestingSuite\smokeTestingSuite.spec.ts:46:10)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\smokeTestingSuite\smokeTestingSuite.spec.ts:45:5)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    test-results\tests-smokeTestingSuite-sm-55a20--popup-window-display-Smoke-Mawista-EU\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[✅ Login process completed
-
-[[ATTACHMENT|..\test-results\tests-smokeTestingSuite-sm-55a20--popup-window-display-Smoke-Mawista-EU\test-failed-1.png]]
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1743 @smoke: TC_003_Payment Order popup_verify that Payment Order Type and corrections option  dropdown display_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="74.173">
-<failure message="smokeTestingSuite.spec.ts:55:6 FIN-TC-1743 @smoke: TC_003_Payment Order popup_verify that Payment Order Type and corrections option  dropdown display_Smoke" type="FAILURE">
-<![CDATA[  [Mawista-EU] › tests\smokeTestingSuite\smokeTestingSuite.spec.ts:55:6 › FIN-TC-1743 @smoke: TC_003_Payment Order popup_verify that Payment Order Type and corrections option  dropdown display_Smoke › Search all the mandatory feilds 
-
-    Error: Exact payer option "TEST PAYER (Do Not Use1)" must be selected
-
-    expect(received).toBeTruthy()
-
-    Received: false
-
-       at page-objects\smokeTestingSuite-pages\smokeTestingSuite-pages.ts:197
-
-      195 |             }
-      196 |         }
-    > 197 |         expect(payerSelected, `Exact payer option "${payer}" must be selected`).toBeTruthy();
-          |                                                                                 ^
-      198 |         await this.appLoader.waitFor({ state: "hidden", timeout: 30000 }).catch(() => {});
-      199 |
-      200 |         await expect(this.poAccount).toBeVisible({ timeout: 10000 });
-
-        at SmokeTestingSuitePage.fillMandaoryDetails (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\smokeTestingSuite-pages\smokeTestingSuite-pages.ts:197:81)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\smokeTestingSuite\smokeTestingSuite.spec.ts:73:10)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\smokeTestingSuite\smokeTestingSuite.spec.ts:72:5)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    test-results\tests-smokeTestingSuite-sm-81ba0-tion-dropdown-display-Smoke-Mawista-EU\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
-<system-out>
-<![CDATA[✅ Login process completed
-
-[[ATTACHMENT|..\test-results\tests-smokeTestingSuite-sm-81ba0-tion-dropdown-display-Smoke-Mawista-EU\test-failed-1.png]]
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1744 @smoke: TC_004_Payer&apos;s Financial Collection_verify that user is navigate to Payer&apos;s Financial collection_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="49.618">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1745 @smoke: TC_005_Payer&apos;s Financial Collection_verify that  all fields are displayed in Payer/Reinsurer Information , Bank Account Information , Collection Information_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="48.356">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1746 @smoke: TC_006_Payer&apos;s Financial Collection_verify that click on search button without filing any fields proper messages are displayed for mandatory fields_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="48.883">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1747 @smoke: TC_007_Account Transaction_Verify that user is navigate to Account Transaction_smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="49.794">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1748 @smoke: TC_008_Account Transaction_Verify that  without filling any values and click on search_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="49.507">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1749 @smoke: TC_009_Account Reconciliation_Verify that user is navigate to Account  Reconciliation_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="46.095">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1750 @smoke: TC_010_Account Reconciliation_Verify that user can search by PO ID- Ex-3600709_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="78.028">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1751 @smoke: TC_011_provider Reconciliation_Verify that user is navigate to provider Reconciliation_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="46.689">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1752 @smoke: TC_012_provider Reconciliation_Verify that in Search Criteria, batch criteria, Transactions  all fields are displayed_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="49.837">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1753 @smoke: TC_013_Provider&apos;s Financial Settlement_verify that  payer and reinsurer radio button are displayed_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="50.171">
-<system-out>
-<![CDATA[✅ Login process completed
-]]>
-</system-out>
-</testcase>
-<testcase name="FIN-TC-1754 @smoke: TC_014_Provider&apos;s Financial Settlement_Verify that when Payer is selected, then  Payer&apos;s auto populated list should be display_Smoke" classname="tests\smokeTestingSuite\smokeTestingSuite.spec.ts" time="106.105">
-<failure message="smokeTestingSuite.spec.ts:331:6 FIN-TC-1754 @smoke: TC_014_Provider&apos;s Financial Settlement_Verify that when Payer is selected, then  Payer&apos;s auto populated list should be display_Smoke" type="FAILURE">
-<![CDATA[  [Mawista-EU] › tests\smokeTestingSuite\smokeTestingSuite.spec.ts:331:6 › FIN-TC-1754 @smoke: TC_014_Provider's Financial Settlement_Verify that when Payer is selected, then  Payer's auto populated list should be display_Smoke › Fill all the mandatory details 
-
-    TimeoutError: locator.waitFor: Timeout 20000ms exceeded.
+    Locator: locator('//button[@type=\'submit\']')
+    Expected: enabled
+    Received: disabled
     Call log:
-      - waiting for locator('//span[text()=\'TEST PAYER (Do Not Use)\']').first() to be visible
+      - expect.toBeEnabled with timeout 30000ms
+      - waiting for locator('//button[@type=\'submit\']')
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
+      -   locator resolved to <button type="submit" disabled="true" mat-raised-button=…>…</button>
+      -   unexpected value "disabled"
 
 
-       at page-objects\smokeTestingSuite-pages\smokeTestingSuite-pages.ts:387
+       at page-objects\login-page.ts:149
 
-      385 |             await this.pfsPayer.fill("");
-      386 |             for (const char of payer) {await this.pfsPayer.type(char, { delay: 250 }); }
-    > 387 |             await option.waitFor({ state: "visible", timeout: 20000 });
-          |                          ^
-      388 |         }
-      389 |         await option.click();      
-      390 |     }
+      147 |         if (!dashboardLoaded && await this.signinButton.isVisible().catch(() => false)) {
+      148 |             console.log('Retrying Sign In...');
+    > 149 |             await expect(this.signinButton).toBeEnabled({timeout: 30000});
+          |                                             ^
+      150 |             await this.signinButton.click({ force: true });
+      151 |         }
+      152 |
 
-        at SmokeTestingSuitePage.fillPayer (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\smokeTestingSuite-pages\smokeTestingSuite-pages.ts:387:26)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\smokeTestingSuite\smokeTestingSuite.spec.ts:349:11)
+        at LoginPage.loginToApplication (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\login-page.ts:149:45)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:38:9)
         at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
-        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\smokeTestingSuite\smokeTestingSuite.spec.ts:348:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:37:5)
         at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
         at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
         at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
         at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    test-results\tests-smokeTestingSuite-sm-11d22-ist-should-be-display-Smoke-Mawista-EU\test-failed-1.png
+    test-results\tests-accountReconcilation-272e8-ance-Account-Reconciliation-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[Retrying Sign In...
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-272e8-ance-Account-Reconciliation-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-133: TC_134_Account Reconciliation_Verify that Account Reconciliation Label is display in bold" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="25.985">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-135: TC_136_Account Reconciliation_Verify that &quot;Only Reimbursement Transactions are allowed to be settled from this screen.&quot; Tip is displayed in red colour" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="50.166">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-136: TC_137_Account Reconciliation_Verify that user can Search with a click on search button by filing all mandatory fields" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="94.201">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-137: TC_138_Account Reconciliation_Verify that Search click on search button with filing all fields" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="117.851">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:124:5 FIN-TC-137: TC_138_Account Reconciliation_Verify that Search click on search button with filing all fields" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:124:5 › FIN-TC-137: TC_138_Account Reconciliation_Verify that Search click on search button with filing all fields › Fill all the mandatory details 
+
+    Error: Timed out 30000ms waiting for expect(locator).toHaveValue(expected)
+
+    Locator: locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+    Expected string: "UAE Dirham"
+    Received string: ""
+    Call log:
+      - expect.toHaveValue with timeout 30000ms
+      - waiting for locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:436
+
+      434 |         await this.ensureReconciliationFormReady();
+      435 |         await this.selectExactPayer(payerValue);
+    > 436 |         await expect(this.currency).toHaveValue("UAE Dirham", {timeout: 30000});
+          |                                     ^
+      437 |
+      438 |         await this.account.click();
+      439 |         const accountOption = this.page.locator("mat-option").filter({
+
+        at AccountReconcilationPage.fillAllDetails (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:436:37)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:142:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:141:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-95c75-tton-with-filing-all-fields-Mawista-EU\test-failed-1.png
     ────────────────────────────────────────────────────────────────────────────────────────────────
 ]]>
 </failure>
 <system-out>
 <![CDATA[✅ Login process completed
 
-[[ATTACHMENT|..\test-results\tests-smokeTestingSuite-sm-11d22-ist-should-be-display-Smoke-Mawista-EU\test-failed-1.png]]
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-95c75-tton-with-filing-all-fields-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-138: TC_139_Account Reconciliation_Verify that Search click on search button without filing any fields" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="55.282">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-139: TC_140_Account Reconciliation_verify that click on Search button with filling all mandatory fields" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="130.641">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:177:5 FIN-TC-139: TC_140_Account Reconciliation_verify that click on Search button with filling all mandatory fields" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:177:5 › FIN-TC-139: TC_140_Account Reconciliation_verify that click on Search button with filling all mandatory fields › Fill all the mandatory details 
+
+    Error: Timed out 30000ms waiting for expect(locator).not.toHaveValue(expected)
+
+    Locator: locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+    Expected string: not ""
+    Received string: ""
+    Call log:
+      - expect.not.toHaveValue with timeout 30000ms
+      - waiting for locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:208
+
+      206 |         await this.ensureReconciliationFormReady();
+      207 |         await this.selectExactPayer(payerValue);
+    > 208 |         await expect(this.currency).not.toHaveValue("", {timeout: 30000});
+          |                                         ^
+      209 |         await expect(this.account).toBeVisible({ timeout: 10000 });
+      210 |         await this.account.click();
+      211 |         const firstAccountOption = this.page
+
+        at AccountReconcilationPage.fillMandatoryDetailsWithRetry (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:208:41)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:195:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:194:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-bc9b8-illing-all-mandatory-fields-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-bc9b8-illing-all-mandatory-fields-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-140: TC_141_Account Reconciliation_Verify that user can search by PO ID- Ex-3600709" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="109.561">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-141: TC_142_Account Reconciliation_Verify that user can search by TXN NBR- ex-4074748" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="107.788">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-142: TC_143_Account Reconciliation_Verify that user can search by destination Account- ex-EXTCARE Claims Management." classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="112.953">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:275:5 FIN-TC-142: TC_143_Account Reconciliation_Verify that user can search by destination Account- ex-EXTCARE Claims Management." type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:275:5 › FIN-TC-142: TC_143_Account Reconciliation_Verify that user can search by destination Account- ex-EXTCARE Claims Management. › Fill all the mandatory details 
+
+    Error: Timed out 30000ms waiting for expect(locator).not.toHaveValue(expected)
+
+    Locator: locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+    Expected string: not ""
+    Received string: ""
+    Call log:
+      - expect.not.toHaveValue with timeout 30000ms
+      - waiting for locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:208
+
+      206 |         await this.ensureReconciliationFormReady();
+      207 |         await this.selectExactPayer(payerValue);
+    > 208 |         await expect(this.currency).not.toHaveValue("", {timeout: 30000});
+          |                                         ^
+      209 |         await expect(this.account).toBeVisible({ timeout: 10000 });
+      210 |         await this.account.click();
+      211 |         const firstAccountOption = this.page
+
+        at AccountReconcilationPage.fillMandatoryDetailsWithRetry (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:208:41)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:293:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:292:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-15dde--EXTCARE-Claims-Management--Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-15dde--EXTCARE-Claims-Management--Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-143: TC_144_Account Reconciliation_Verify that user can search by Principle Ex-8088702" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="135.043">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:309:5 FIN-TC-143: TC_144_Account Reconciliation_Verify that user can search by Principle Ex-8088702" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:309:5 › FIN-TC-143: TC_144_Account Reconciliation_Verify that user can search by Principle Ex-8088702 › Fill all the mandatory details 
+
+    Error: Timed out 30000ms waiting for expect(locator).not.toHaveValue(expected)
+
+    Locator: locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+    Expected string: not ""
+    Received string: ""
+    Call log:
+      - expect.not.toHaveValue with timeout 30000ms
+      - waiting for locator('//mat-label[normalize-space()=\'Currency\']/ancestor::mat-form-field//input')
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+      -   locator resolved to <input matinput="" required="" role="combobox" id="mat-…/>
+      -   unexpected value ""
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:208
+
+      206 |         await this.ensureReconciliationFormReady();
+      207 |         await this.selectExactPayer(payerValue);
+    > 208 |         await expect(this.currency).not.toHaveValue("", {timeout: 30000});
+          |                                         ^
+      209 |         await expect(this.account).toBeVisible({ timeout: 10000 });
+      210 |         await this.account.click();
+      211 |         const firstAccountOption = this.page
+
+        at AccountReconcilationPage.fillMandatoryDetailsWithRetry (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:208:41)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:327:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:326:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-c982d-rch-by-Principle-Ex-8088702-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-c982d-rch-by-Principle-Ex-8088702-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-144: TC_145_Account Reconciliation_Verify that user can search inValidvalue Ex-erw" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="76.603">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-146: TC_149_Account Reconciliation_verify that select settled checkbox from dropdown and  click on upload button" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="76.625">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-147: TC_150_Account Reconciliation_verify that in popup window Select file or Drop it here text is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="72.384">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-148: TC_151_Account Reconciliation_verify that click on Select file then file open window is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="74.954">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-149: TC_152_Account Reconciliation_verify that user can upload xls, xlsx file" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="71.594">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-151: TC_154_Account Reconciliation_verify that user can upload txt,ppt,png,jpeg,mp4 file" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="74.493">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-153: TC_156_Account Reconciliation_verify that select an file xls and click on Upload button then user can upload file" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="74.139">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-154: TC_157_Account Reconciliation_verify that without selectinng any file and click on upload button" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="80.169">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-155: TC_158_Account Reconciliation_verify that  click on close button then popup window get closed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="83.298">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-158: TC_161_Account Reconciliation_Verify that Items per page label and dropdown is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="25.959">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-159: TC_162_Account Reconciliation_IN dropdown 10,15,20, 30, 50, 100, 250 values are displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="23.555">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1211: TC_517_Account Reconciliation_verify that up and down arrow is displayed in search result" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="70.443">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1212: TC_518_Account Reconciliation_verify that click on up arrow then data is displayed in ascending order" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="67.887">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1213: TC_519_Account Reconciliation_verify that click on down arrow then data is displayed in descending order" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="70.509">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1214: TC_520_Account Reconciliation_verify that In search result provider column has more hyperlink is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="140.6">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:971:5 FIN-TC-1214: TC_520_Account Reconciliation_verify that In search result provider column has more hyperlink is displayed" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:971:5 › FIN-TC-1214: TC_520_Account Reconciliation_verify that In search result provider column has more hyperlink is displayed › Fill all the mandatory details 
+
+    Error: Exact payer option "TEST PAYER (Do Not Use1)" could not be selected
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:410
+
+      408 |         }
+      409 |
+    > 410 |         throw new Error(`Exact payer option "${payerValue}" could not be selected`);
+          |               ^
+      411 |     }
+      412 |
+      413 |     async clickSearchButtn(){
+
+        at AccountReconcilationPage.selectExactPayer (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:410:15)
+        at AccountReconcilationPage.fillMandatoryDetailsTC1214 (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:227:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:995:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:994:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-70f7c-more-hyperlink-is-displayed-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-70f7c-more-hyperlink-is-displayed-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1215: TC_521_Account Reconciliation_verify that click on more then Reimbursement Claims text and Hide hyperlink is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="136.396">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:1015:5 FIN-TC-1215: TC_521_Account Reconciliation_verify that click on more then Reimbursement Claims text and Hide hyperlink is displayed" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:1015:5 › FIN-TC-1215: TC_521_Account Reconciliation_verify that click on more then Reimbursement Claims text and Hide hyperlink is displayed › Fill all the mandatory details 
+
+    Error: Exact payer option "TEST PAYER (Do Not Use1)" could not be selected
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:410
+
+      408 |         }
+      409 |
+    > 410 |         throw new Error(`Exact payer option "${payerValue}" could not be selected`);
+          |               ^
+      411 |     }
+      412 |
+      413 |     async clickSearchButtn(){
+
+        at AccountReconcilationPage.selectExactPayer (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:410:15)
+        at AccountReconcilationPage.fillMandatoryDetailsTC1214 (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:227:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1033:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1032:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-3bfba-Hide-hyperlink-is-displayed-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-3bfba-Hide-hyperlink-is-displayed-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1216: TC_522_Account Reconciliation_verify that click on hide then more hyperlink is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="137.572">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:1057:5 FIN-TC-1216: TC_522_Account Reconciliation_verify that click on hide then more hyperlink is displayed" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:1057:5 › FIN-TC-1216: TC_522_Account Reconciliation_verify that click on hide then more hyperlink is displayed › Fill all the mandatory details 
+
+    Error: Exact payer option "TEST PAYER (Do Not Use1)" could not be selected
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:410
+
+      408 |         }
+      409 |
+    > 410 |         throw new Error(`Exact payer option "${payerValue}" could not be selected`);
+          |               ^
+      411 |     }
+      412 |
+      413 |     async clickSearchButtn(){
+
+        at AccountReconcilationPage.selectExactPayer (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:410:15)
+        at AccountReconcilationPage.fillMandatoryDetailsTC1214 (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:227:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1075:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1074:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-e2d99-more-hyperlink-is-displayed-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-e2d99-more-hyperlink-is-displayed-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1217: TC_523_Account Reconciliation_verify that from due date label and textbox is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="34.42">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1218: TC_524_Account Reconciliation_verify that calender icon is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="27.486">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1219: TC_525_Account Reconciliation_verify that click on calender icon then calender get open with current date selected by default" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="24.706">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1220: TC_526_Account Reconciliation_verify that user can select old date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="24.175">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1221: TC_527_Account Reconciliation_verify that user can select future date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="27.456">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1222: TC_528_Account Reconciliation_verify that To Due date label and textbox is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="65.819">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1223: TC_529_Account Reconciliation_verify that calender icon is displayed" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="64.844">
+<system-out>
+<![CDATA[✅ Login process completed
+Payer "ABU DHABI NATIONAL INSURANCE CO. ADNIC" selected successfully.
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1224: TC_530_Account Reconciliation_verify that click on calender icon then calender get open with current date selected by default" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="46.919">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1225: TC_531_Account Reconciliation_verify that user can select old date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="46.62">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1226: TC_532_Account Reconciliation_verify that user can select future date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="46.364">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1227: TC_533_Account Reconciliation_verify that user can select To Due date less than from due date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="84.63">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1228: TC_534_Account Reconciliation_verify that user can select To Due date greater than from due date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="69.972">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1229: TC_535_Account Reconciliation_verify that user can select same To Due date and from due date" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="69.696">
+<system-out>
+<![CDATA[✅ Login process completed
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1230: TC_536_Account Reconciliation_Verify that Payment order Id textbox accept alphabeats" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="23.9">
+<system-out>
+<![CDATA[✅ Login process completed
+
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1231: TC_537_Account Reconciliation_Verify that Payment order Id textbox accept numbers" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="25.752">
+<system-out>
+<![CDATA[✅ Login process completed
+[36m[AsyncFunction: textContent][39m
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1232: TC_538_Account Reconciliation_Verify that Payment order Id textbox accept specail charachters" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="25.514">
+<system-out>
+<![CDATA[✅ Login process completed
+
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1233: TC_539_Account Reconciliation_Verify that Payment order Id textbox accept blank spaces" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="22.941">
+<system-out>
+<![CDATA[✅ Login process completed
+
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1234: TC_540_Account Reconciliation_Verify that Payment order Id textbox accept leading and trailing spaces" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="30.98">
+<system-out>
+<![CDATA[✅ Login process completed
+[36m[AsyncFunction: textContent][39m
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1378: TC_684_Account Reconciliation_verify that fill mandatory fields , search result and click on generate" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="110.161">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:1589:5 FIN-TC-1378: TC_684_Account Reconciliation_verify that fill mandatory fields , search result and click on generate" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:1589:5 › FIN-TC-1378: TC_684_Account Reconciliation_verify that fill mandatory fields , search result and click on generate › Click on the generate button 
+
+    Error: Timed out 30000ms waiting for expect(locator).toBeVisible()
+
+    Locator: locator('mat-expansion-panel-header').filter({ hasText: 'Preferences' })
+    Expected: visible
+    Received: <element(s) not found>
+    Call log:
+      - expect.toBeVisible with timeout 30000ms
+      - waiting for locator('mat-expansion-panel-header').filter({ hasText: 'Preferences' })
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:974
+
+      972 |         await expect(this.generatebutton).toBeEnabled();
+      973 |         await this.generatebutton.click();
+    > 974 |         await expect(this.preferences).toBeVisible({timeout: 30000});
+          |                                        ^
+      975 |         if (!await this.fileName.isVisible()) {
+      976 |             await this.preferences.click();
+      977 |         }
+
+        at AccountReconcilationPage.clickGenerateButton (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:974:40)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1611:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1610:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-5b3c9-esult-and-click-on-generate-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-5b3c9-esult-and-click-on-generate-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1379: TC_685_Account Reconciliation_verify that fill fields , search result and click on generate" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="100.305">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:1616:5 FIN-TC-1379: TC_685_Account Reconciliation_verify that fill fields , search result and click on generate" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:1616:5 › FIN-TC-1379: TC_685_Account Reconciliation_verify that fill fields , search result and click on generate › Click on the generate button 
+
+    Error: Timed out 30000ms waiting for expect(locator).toBeVisible()
+
+    Locator: locator('mat-expansion-panel-header').filter({ hasText: 'Preferences' })
+    Expected: visible
+    Received: <element(s) not found>
+    Call log:
+      - expect.toBeVisible with timeout 30000ms
+      - waiting for locator('mat-expansion-panel-header').filter({ hasText: 'Preferences' })
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:974
+
+      972 |         await expect(this.generatebutton).toBeEnabled();
+      973 |         await this.generatebutton.click();
+    > 974 |         await expect(this.preferences).toBeVisible({timeout: 30000});
+          |                                        ^
+      975 |         if (!await this.fileName.isVisible()) {
+      976 |             await this.preferences.click();
+      977 |         }
+
+        at AccountReconcilationPage.clickGenerateButton (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:974:40)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1638:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1637:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-c11b6-esult-and-click-on-generate-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-c11b6-esult-and-click-on-generate-Mawista-EU\test-failed-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="FIN-TC-1380: TC_686_Account Reconciliation_Verify that jobs then popup message is display" classname="tests\accountReconcilation\accountReconcilation.spec.ts" time="97.977">
+<properties>
+<property name="Screen shot on Failure" value="test-results/screenshots/sc.png">
+</property>
+</properties>
+<failure message="accountReconcilation.spec.ts:1643:5 FIN-TC-1380: TC_686_Account Reconciliation_Verify that jobs then popup message is display" type="FAILURE">
+<![CDATA[  [Mawista-EU] › tests\accountReconcilation\accountReconcilation.spec.ts:1643:5 › FIN-TC-1380: TC_686_Account Reconciliation_Verify that jobs then popup message is display › Click on the generate button 
+
+    Error: Timed out 30000ms waiting for expect(locator).toBeVisible()
+
+    Locator: locator('mat-expansion-panel-header').filter({ hasText: 'Preferences' })
+    Expected: visible
+    Received: <element(s) not found>
+    Call log:
+      - expect.toBeVisible with timeout 30000ms
+      - waiting for locator('mat-expansion-panel-header').filter({ hasText: 'Preferences' })
+
+
+       at page-objects\accountReconcilation-pages\accountReconcilation-page.ts:974
+
+      972 |         await expect(this.generatebutton).toBeEnabled();
+      973 |         await this.generatebutton.click();
+    > 974 |         await expect(this.preferences).toBeVisible({timeout: 30000});
+          |                                        ^
+      975 |         if (!await this.fileName.isVisible()) {
+      976 |             await this.preferences.click();
+      977 |         }
+
+        at AccountReconcilationPage.clickGenerateButton (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\page-objects\accountReconcilation-pages\accountReconcilation-page.ts:974:40)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1665:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\common\testType.js:236:24)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\tests\accountReconcilation\accountReconcilation.spec.ts:1664:5)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:336:9)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\workerMain.js:328:7)
+        at C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (C:\Users\ashwini.sunil.yeskar\Replacement Data\Replacement Data\AutomationTesting-IRISPortal-Playwright (2)\AutomationTesting-IRISPortal-Playwright\2)\AutomationTesting-IRISPortal-Playwright\node_modules\playwright\lib\worker\testInfo.js:297:11)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-accountReconcilation-bf656-en-popup-message-is-display-Mawista-EU\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[✅ Login process completed
+
+[[ATTACHMENT|..\test-results\tests-accountReconcilation-bf656-en-popup-message-is-display-Mawista-EU\test-failed-1.png]]
 ]]>
 </system-out>
 </testcase>
