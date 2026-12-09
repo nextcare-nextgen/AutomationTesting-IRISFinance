@@ -436,6 +436,10 @@ export function mapFinanceData(
             financeData[mapping.sourceKey],
             `financeData.${mapping.sourceKey}`,
         );
+        console.log(
+            `[Finance orchestrator] ${mapping.targetFile} › ${mapping.targetKey}.${mapping.targetField}: `
+            + `${JSON.stringify(target[mapping.targetField])} → ${JSON.stringify(source[mapping.sourceField])}`,
+        );
         target[mapping.targetField] = source[mapping.sourceField];
     }
 

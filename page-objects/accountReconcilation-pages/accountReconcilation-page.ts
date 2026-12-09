@@ -204,22 +204,47 @@ export class AccountReconcilationPage{
 
     async fillMandatoryDetailsWithRetry(payerValue: string) {
         await this.ensureReconciliationFormReady();
-        await this.selectExactPayer(payerValue);
-        await expect(this.currency).not.toHaveValue("", {timeout: 30000});
-        await expect(this.account).toBeVisible({ timeout: 10000 });
-        await this.account.click();
-        const firstAccountOption = this.page
-            .locator(".cdk-overlay-pane mat-option:not([aria-disabled='true'])")
-            .filter({hasNotText: /^\s*-- Select --\s*$/})
-            .first();
-        await expect(firstAccountOption, "At least one account must be available").toBeVisible({
-            timeout: 20000,
-        });
-        // Options re-render while the list loads, so retry the click until it is stable
-        await expect(async () => {
-            await firstAccountOption.click({timeout: 5000});
-        }).toPass({timeout: 30000});
+        await this.selectAccountWithRetry(payerValue);
         console.log(`Payer "${payerValue}" selected successfully.`);
+    }
+
+    // Accounts load asynchronously after the payer is chosen; if the list only shows
+    // "-- Select --", close it, wait, and re-select the payer before trying again.
+    private async selectAccountWithRetry(payerValue: string, accountPattern?: RegExp) {
+        for (let attempt = 0; attempt < 3; attempt++) {
+            await this.selectExactPayer(payerValue);
+            await expect(this.currency).not.toHaveValue("", {timeout: 30000});
+            if (accountPattern) {
+                await expect(this.currency).toHaveValue("UAE Dirham", {timeout: 30000});
+            }
+            await this.appLoader.waitFor({state: "hidden", timeout: 30000}).catch(() => {});
+            await this.page.waitForTimeout(3000);
+
+            let accountOption = this.page
+                .locator(".cdk-overlay-pane mat-option:not([aria-disabled='true'])")
+                .filter({hasNotText: /^\s*-- Select --\s*$/});
+            if (accountPattern) accountOption = accountOption.filter({hasText: accountPattern});
+            accountOption = accountOption.first();
+
+            await expect(this.account).toBeVisible({timeout: 10000});
+            await this.account.click();
+            const optionVisible = await accountOption
+                .waitFor({state: "visible", timeout: 15000})
+                .then(() => true)
+                .catch(() => false);
+            if (!optionVisible) {
+                console.log(`Account list empty (attempt ${attempt + 1}); retrying payer selection...`);
+                await this.page.keyboard.press("Escape");
+                await this.page.waitForTimeout(5000);
+                continue;
+            }
+            // Options re-render while the list loads, so retry the click until it is stable
+            await expect(async () => {
+                await accountOption.click({timeout: 5000});
+            }).toPass({timeout: 30000});
+            return;
+        }
+        throw new Error("At least one account must be available");
     }
 
     async fillMandatoryDetailsTC1214(payerValue: string,accountValue: string) {
@@ -432,17 +457,7 @@ export class AccountReconcilationPage{
     
     async fillAllDetails(payerValue: string, fromDue: string, toDue: string) {
         await this.ensureReconciliationFormReady();
-        await this.selectExactPayer(payerValue);
-        await expect(this.currency).toHaveValue("UAE Dirham", {timeout: 30000});
-
-        await this.account.click();
-        const accountOption = this.page.locator("mat-option").filter({
-            hasText: /^\s*ADNIC - Escrow\s*$/i,
-        });
-        await expect(accountOption).toBeVisible({timeout: 20000});
-        await expect(async () => {
-            await accountOption.click({timeout: 5000});
-        }).toPass({timeout: 30000});
+        await this.selectAccountWithRetry(payerValue, /^\s*ADNIC - Escrow\s*$/i);
 
         await this.fromDueDate.fill(fromDue.trim());
         await this.fromDueDate.press("Tab");

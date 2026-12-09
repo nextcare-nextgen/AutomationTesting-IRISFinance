@@ -135,7 +135,21 @@ export class LoginPage {
             await expect(recaptchaErrorDialog).toBeHidden({ timeout: 30000 });
         }
 
-        await expect(this.signinButton).toBeEnabled({ timeout: 50000 });
+        // On slow CI agents the reCAPTCHA can keep Sign In disabled; reload and refill once
+        let signInEnabled = await expect(this.signinButton)
+            .toBeEnabled({ timeout: 40000 })
+            .then(() => true)
+            .catch(() => false);
+        if (!signInEnabled) {
+            console.log("Sign In still disabled; reloading login page once...");
+            await this.page.reload({ waitUntil: "domcontentloaded", timeout: 120000 });
+            await expect(this.userNameOrEmailInputField).toBeVisible({ timeout: 60000 });
+            await this.userNameOrEmailInputField.fill(superUser);
+            await expect(this.passwordInputField).toBeVisible({ timeout: 30000 });
+            await this.passwordInputField.fill(password);
+            await this.page.waitForTimeout(5000);
+        }
+        await expect(this.signinButton).toBeEnabled({ timeout: 60000 });
         await this.signinButton.click({ force: true });
 
         const dashboardSearch = this.page.locator('input[placeholder="Quick Search"]');
